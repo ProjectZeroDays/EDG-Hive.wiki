@@ -1,8 +1,6 @@
 <div align="center">
 
-<p align="center">
-  <img src="[/web/public/hive-README.png" alt="Hive Logo](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/hive-README.png)" width="200">
-</p>
+![HIVE](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/hive-README.png)
 
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
 configuration, target setup, operations, troubleshooting.

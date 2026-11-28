@@ -6,7 +6,7 @@
 
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
 configuration, target setup, operations, troubleshooting.
-
+</div>
 ---
 
 ## 0. Architecture at a glance

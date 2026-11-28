@@ -2,8 +2,11 @@
 
 ![HIVE](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/hive-README.png)
 
+-- --
+
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
 configuration, target setup, operations, troubleshooting.
+
 </div>
 ---
 

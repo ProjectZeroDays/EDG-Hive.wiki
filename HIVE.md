@@ -5,10 +5,12 @@
 
 --- 
 
+![Center For Cyber Intelligence](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/cia2.png?raw=false)
+
+---
+
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
 configuration, target setup, operations, troubleshooting.
-
-![Center For Cyber Intelligence](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/cia2.png?raw=false)
 
 ---
 </div>

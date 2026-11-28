@@ -1,6 +1,4 @@
-<p>
-  <img src="web/public/hive-README.png" alt="Hive Logo" width="200">
-</p>
+
 
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
 configuration, target setup, operations, troubleshooting.

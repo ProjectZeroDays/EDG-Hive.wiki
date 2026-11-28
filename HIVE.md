@@ -3,10 +3,6 @@
 
 ![HIVE](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/hive-README.png)
 
---- 
-
-![Center For Cyber Intelligence](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/cia2.png?raw=false)
-
 ---
 
 Self-hosted LLM-driven penetration testing platform: installation, access, LLM
@@ -472,3 +468,14 @@ POST /api/tasks/{id}/scope    {"kind":"ip|cidr|...","value":"...","reason":"..."
 GET/POST /api/llm/profiles    profile CRUD
 POST /api/llm/test            profile connectivity test (UI)
 ```
+
+---
+
+
+<div align="center">
+
+![HIVE](https://github.com/ProjectZeroDays/EDG-HIVE/blob/master/web/public/hive-README.png)
+
+</div>
+
+---

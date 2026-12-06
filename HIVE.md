@@ -76,6 +76,33 @@ See [Pentest Swarm Integration](Pentest-Swarm-Integration) for setup, lifecycle,
 
 ---
 
+## Network Transport Policy
+
+The **System > Network** page manages exposure and route providers:
+
+- **Tor routing** for outbound target traffic.
+- **Tor/onion posture** for `.onion` and Tor-oriented isolation.
+- **DNSCrypt** with curated Cloudflare and Quad9 resolver profiles.
+- **Cloudflare quick tunnels** for temporary public access.
+- **Tailscale** for private mesh access.
+
+HIVE validates the complete proposed network state before applying settings or starting
+processes. Invalid combinations return structured conflict details and open a warning
+dialog in the UI.
+
+| Blocked combination | Reason |
+|---|---|
+| DNSCrypt + Tor/onion | Public DNS providers are clearnet DNS providers and can leak or contradict the Tor route. |
+| Cloudflare Tunnel + Tor/onion | A public clearnet edge exposure conflicts with Tor/onion isolation. |
+| Tor + Tailscale | Both are route-level providers with ambiguous precedence. |
+| Tor + global proxy | Tor and the upstream proxy compete for outbound route ownership. |
+| Strict resolver flags + incompatible profile | HIVE rejects profiles missing selected no-logging, DNSSEC, or reverse-DNS/PTR capabilities. |
+
+See [Network Transport Policy](Network-Transport-Policy) for resolver metadata,
+configuration lifecycle, and verification steps.
+
+---
+
 ## 1. Access
 
 ### 1.1 SSH port forward (the durable fix — pending provider action)

@@ -45,6 +45,37 @@ your PC  --(1)-->  access path  -->  hive (127.0.0.1:8787)
 
 ---
 
+## Pentest Swarm integration
+
+HIVE includes an optional native integration based on the swarm coordination and
+verification ideas in [Pentest-Swarm-AI](https://github.com/ProjectZeroDays/Pentest-Swarm-AI).
+It adds specialist conversational agents, shipped skills, and deterministic custom tools
+without bypassing HIVE scope, target, approval, or budget controls.
+
+### Agents
+
+| Agent key | Role |
+|---|---|
+| `swarm_recon` | Coordinates authorized, breadth-first recon and prioritizes uncovered surfaces. |
+| `swarm_verifier` | Challenges leads and promotes findings only with replayable evidence. |
+| `swarm_reporter` | Synthesizes deduplicated findings, severity, remediation, retest steps, and coverage caveats. |
+
+### Skills
+
+- `swarm-recon` — surface mapping, reachability, blocker tracking, and handoff quality.
+- `swarm-verification` — differential/oracle verification, evidence labels, and false-positive resistance.
+- `swarm-reporting` — evidence-preserving report structure and honest negative-result language.
+
+### Custom tools
+
+- `swarm_scope_advisor` — returns whether a target hostname or IP matches exact allowed domains or CIDRs.
+- `swarm_coverage_assessor` — calculates low, medium, or high confidence and explains coverage limitations.
+- `swarm_finding_deduper` — normalizes and deduplicates findings by category, title, and target.
+
+See [Pentest Swarm Integration](Pentest-Swarm-Integration) for setup, lifecycle, and customization details.
+
+---
+
 ## 1. Access
 
 ### 1.1 SSH port forward (the durable fix — pending provider action)
